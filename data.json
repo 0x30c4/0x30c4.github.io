@@ -1,0 +1,112 @@
+{
+  "name": "Abdullah Intesar Sanaf",
+  "email": "sanaf@0x30c4.dev",
+  "summary": "Experienced Software Engineer and Content Engineer with a focus on building secure, scalable backend systems using Go, Python, and cloud technologies. Skilled in optimizing performance, debugging complex systems, and developing cybersecurity content. As a Content Engineer, I design hands-on security labs and CTF challenges to help others learn real-world attack techniques. Passionate about problem-solving and continuous learning.",
+  "experiences": [
+    {
+      "job_title": "Content Engineer",
+      "company": "Hack The Box",
+      "company_site": "https://www.hackthebox.com/",
+      "job_type": "Full-time",
+      "location": "Remote",
+      "start": "April 2025",
+      "end": "Present",
+      "responsibilities": [
+        "Developed exclusive security machines focusing on emerging CVEs, vulnerabilities, and exploitation techniques.",
+        "Designed and deployed Cloud labs to simulate real-world attack scenarios and security challenges.",
+        "Conducted extensive testing, maintenance, and validation of machines, labs, and Capture The Flag (CTF) challenges.",
+        "Addressed unplanned work, bug fixes, and maintenance tasks to ensure smooth operations.",
+        "Collaborated daily with the Content Development, Infrastructure, and Security teams to deliver high-quality cybersecurity training content.",
+        "Performed continuous security research to stay updated on the latest vulnerabilities, exploits, and tactics.",
+        "Automated recurring security tasks to improve efficiency and streamline development workflows."
+      ]
+    },
+    {
+      "job_title": "Golang Engineer",
+      "company": "SecureLayer7",
+      "company_site": "https://securelayer7.net/",
+      "job_type": "Full-time",
+      "location": "Remote",
+      "start": "August 2024",
+      "end": "April 2025",
+      "responsibilities": [
+        "Designed and deployed high-performance backend systems using Go, enabling robust, scalable, and secure applications for cybersecurity solutions.",
+        "Spearheaded optimizations in the main scan engine, improving template parsing and boosting performance by ~20%.",
+        "Enhanced PostgreSQL database performance, achieving a 30% reduction in query execution times and streamlining complex real-time data models.",
+        "Architected and implemented scalable RESTful APIs and microservices using Go, improving response times by 25%.",
+        "Delivered 100% test coverage on critical systems through unit and integration tests, ensuring system reliability and maintainability.",
+        "Improved deployment times by 40% through containerization using Docker and Helm, alongside scalable solutions on Google Cloud Platform."
+      ]
+    },
+    {
+      "job_title": "Backend Engineer",
+      "company": "Memepad",
+      "company_site": "https://memepad.ai/",
+      "job_type": "Part-time, Contract",
+      "location": "Remote",
+      "start": "April 2024",
+      "end": "July 2024",
+      "responsibilities": [
+        "Developed and integrated new features into existing backend systems, improving performance by 30% and ensuring seamless functionality across services.",
+        "Wrote comprehensive unit tests covering 95% of critical code paths, reducing production bugs by 40% and increasing deployment confidence.",
+        "Set up Grafana dashboards to monitor over 50 key performance indicators, reducing issue detection time by 50% and improving system health tracking.",
+        "Designed and built automated trading bots for Telegram, processing over 1,000 trades daily using Go for backend logic, PostgreSQL for data storage, and Traefik for load balancing.",
+        "Orchestrated containerized applications with Kubernetes, achieving 99.9% uptime and supporting up to 10,000 concurrent users seamlessly."
+      ]
+    },
+    {
+      "job_title": "Software Engineer",
+      "company": "Octagram LTD",
+      "company_site": "https://www.octagramltd.com",
+      "job_type": "Full-Time",
+      "location": "Hybrid",
+      "start": "November 2022",
+      "end": "July 2024",
+      "responsibilities": [
+        "Engineered and implemented scalable backend solutions, increasing case resolution efficiency and enhancing criminal identification and investigation processes.",
+        "Leveraged Python, Golang, PHP, and AWS to architect secure backend systems, reducing system downtime and improving overall reliability.",
+        "Developed and optimized over 100 API endpoints using Django, FastAPI, GoGin, and PHP, achieving a 25% reduction in response times for critical applications.",
+        "Managed and maintained over 20 Linux servers, ensuring 99.9% uptime and seamless operations for high-demand backend services."
+      ]
+    },
+    {
+      "job_title": "Backend Developer",
+      "company": "Digital Marketing Web Design Company",
+      "company_site": "#",
+      "job_type": "Part-Time, Contract",
+      "location": "Remote",
+      "start": "October 2020",
+      "end": "April 2022",
+      "responsibilities": [
+        "Engineered solutions using Python, PHP, MySQL, Docker, and GitLab for a Digital Marketing Web Design Company, optimizing backend services and delivering scalable web solutions.",
+        "Developed and integrated REST APIs with Django and Laravel, driving new feature implementation and improving backend functionality.",
+        "Managed cloud infrastructure on Google Cloud, ensuring efficient deployment and maintenance of services, contributing to smooth operations and scalability.",
+        "Reduced system downtime by 30% through the resolution of complex backend issues, significantly improving application performance and user experience."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "GhostBin",
+      "live_link": "https://gbin.me",
+      "github": "https://github.com/0x30c4/GhostBin",
+      "start": "March 2024",
+      "end": "March 2024",
+      "description": [
+        "Developed a lightweight, high-performance pastebin using Go and Redis, emphasizing simplicity and speed for text snippet sharing.",
+        "Implemented a command-line interface for seamless pasting without the need for a browser, enhancing user accessibility.",
+        "Engineered data persistence functionality with Redis, ensuring reliable storage and retrieval of pasted text snippets.",
+        "Conducted unit testing to validate the functionality and reliability of the GhostBin pastebin, ensuring robust performance under various scenarios."
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": "Go, Python, JavaScript, SQL, Bash, PHP, C.",
+    "Frameworks": "Django, Flask, Laravel, FastAPI, GoGin.",
+    "Container Orchestration": "Docker, Kubernetes.",
+    "Databases": "Postgres, MySQL, Redis, MongoDB.",
+    "Operating Systems": "Linux, Unix.",
+    "Cloud Platform": "Google Cloud",
+    "Version Control": "Git"
+  }
+}
